@@ -9,7 +9,7 @@ The following package managers are available:
  - apt-get   (Debian, Ubuntu, Pop!_OS, Mint, etc.)
  - pacman    (Arch, Artix, Arco, Manjaro, etc.)
  - dnf       (Fedora)
- - pkg       (FreeBSD, (probaly Termux as well))
+ - pkg       (FreeBSD, (perhaps Termux as well))
  - pkg_add   (OpenBSD)
  - pkgin     (NetBSD)
 
