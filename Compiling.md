@@ -13,7 +13,7 @@ The following package managers are available:
  - pkg_add   (OpenBSD)
  - pkgin     (NetBSD)
 
-If the system the user wants to compile OAWP does not have any of these package managers, the next approach may be the solution. Gentoo Linux and CentOS Linux are some examples of distributions that are not compatible for automatic dependencies install.<br>
+If the system on which the user wants to compile OAWP does not have any of these package managers, the next approach may be the solution. Gentoo Linux and CentOS Linux are some examples of distributions that are not compatible for automatic dependencies install.<br>
 
 The manual approach is by selecting the packages and install them manually.
 The dependencies OAWP needs for compiling and executing are the following:
