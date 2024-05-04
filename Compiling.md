@@ -24,7 +24,7 @@ The dependencies OAWP needs for compiling and executing are the following:
  - libx11    (dev)
  - libconfig (dev)
 
-**NOTE**: From system to system, the packages may have different name!
+**NOTE**: Different systems may have different package names!
 
 ### Automatic compiling
 The following command will be used for automatic compiling:
