@@ -2,7 +2,7 @@ OAWP is an animated wallpaper player written with the Imlib2 library for X11 des
 
 The basics of it are very simple: Every frame will have it's own image files which OAWP will display each with specific time interval and repeat.
 
-It's uses a lot resources such as RAM and CPU. A simple animated wallpaper with 15 frames and with a resolution of 1080x1920 (1080p/FullHD) can easily use 130MiB of RAM and if running on an old processor(before Intel Core Duo), the CPU usage can be quite noticeable.
+It's uses a lot resources such as RAM and CPU. A simple animated wallpaper with 15 frames and with a resolution of 1920x1080 (1080p/FullHD) can easily use 130MiB of RAM and if running on an old processor(before Intel Core Duo), the CPU usage can be quite noticeable.
 
 It is not supposed to run in modern Desktop Environments such as KDE Plasma, Cinnamon, GNOME(and more), but with thinkering it can be done. Instead, OAWP is written for primitive X11 Window Managers such as dwm.
 
