@@ -1,6 +1,6 @@
 # Welcome to the OAWP wiki!
 **NOTE**: This wiki is still missing a lot of information and will be updated soon.<br>
-**NOTE**: OAWP is still in early development and it's still not stable.
+**NOTE**: OAWP and OAWP-gui are still in their early development days, and thus they still not stable.
 
 OAWP is an animated wallpaper player based on AlecsFerra's animated_wallpaper.c [github gist](https://gist.github.com/AlecsFerra/ef1cc008990319f3b676eb2d8aa89903) made to be easily configurable, be fast and work in compositors.<br>
 
