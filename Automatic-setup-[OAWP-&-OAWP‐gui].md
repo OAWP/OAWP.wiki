@@ -11,4 +11,4 @@ If you:
 
 then you should go to:
   - [Manual installation ‐ OAWP](Manual-installation-‐-OAWP) wiki page for OAWP
-  - [Manual installation ‐ OAWP-gui](Manual-installation-‐-OAWP-gui) wiki page for the OAWP-gui tool
+  - [Manual installation ‐ OAWP-gui](Manual-installation-‐-OAWP‐gui) wiki page for the OAWP-gui tool
