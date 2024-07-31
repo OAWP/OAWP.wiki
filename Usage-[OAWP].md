@@ -37,7 +37,7 @@ foo$ setsid oawp
 If you have a command-like menu such as [`dmenu`](https://tools.suckless.org/dmenu/), you can use that as well and you wouldn't need to bother running a terminal. 
 
 # Optional arguments
-AWP supports both configuration files and command-line arguments. Using arguments can greatly reduce the time for testing, troubleshoting and tweaking in a stateless manner, so they won't be saved in the configuration file.
+OAWP supports both configuration files and command-line arguments. Using arguments can greatly reduce the time for testing, troubleshoting and tweaking in a stateless manner, so they won't be saved in the configuration file.
 
 ## Help
 `oawp --help` or `oawp -h` can be used to list the following list of commands:
