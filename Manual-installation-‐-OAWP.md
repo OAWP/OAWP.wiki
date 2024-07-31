@@ -1,5 +1,5 @@
 # Dependencies
-_Note: On Microsoft Windows and Apple macOS, this approach will be automatically done for you by CMake._
+_Note: On Microsoft Windows and Apple macOS, this approach will be automatically done for you by CMake, so please skip this step._
 
 ## Automatic
 The easiest approach is by running the `/sh/prepare.sh` script from the root of the project with root privileges:<br>
