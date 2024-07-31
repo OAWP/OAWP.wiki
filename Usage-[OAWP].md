@@ -12,7 +12,7 @@ Unlike most FOSS Animated Wallpaper Players/Engines, OAWP can run along with scr
 _Note: OAWP will implement support for Wayland, popular Desktop Environments and more operating systems in the future_
 
 # Running OAWP
-Before running, OAWP needs to be configured, for that, check the [Configuring](#Configuring) section.
+_Note: Before running, OAWP needs to be configured. For that, check the [Configuring](#Configuring) section_
 
 ## Automatically
 If using `startx`, `.xinitrc` needs to contain the `oawp &` command, with arguments at your choice:
