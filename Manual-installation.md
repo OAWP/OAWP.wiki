@@ -1,4 +1,6 @@
-### Installing the dependencies
+# Dependencies
+_Note: On Microsoft Windows and Apple macOS, this approach will be automatically done for you._
+
 The easiest approach is by running the `configure.sh` script:<br>
 
 ```bash
