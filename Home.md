@@ -4,7 +4,7 @@
 
 OAWP is an animated wallpaper player based on AlecsFerra's animated_wallpaper.c [github gist](https://gist.github.com/AlecsFerra/ef1cc008990319f3b676eb2d8aa89903) made to be easily configurable, be fast and work in compositors.<br>
 
-- For auto-installation, check the [Automatic setup [OAWP & OAWP‐gui]](Automatic-setup-[OAWP-&-OAWP‐gui]) page
+- For auto-installation, check the [Automatic setup](Automatic-setup) page
 - For manual installation, check the:
   - [Manual installation [OAWP]](Manual-installation-[OAWP]) page for OAWP
   - [Manual installation [OAWP‐gui]](Manual-installation-[OAWP‐gui]) page for OAWP-gui 
